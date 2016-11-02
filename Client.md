@@ -1,4 +1,4 @@
-#Overview
+##Overview
 The client-side code specified in the **gs-rest-client** directory contains a simple java REST client and some helper classes to aid in data transfer to a server. 
 
 ##Classes
