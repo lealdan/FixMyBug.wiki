@@ -1,4 +1,4 @@
-#Overview
+##Overview
 The server-side code specified in the **gs-rest-server** directory contains a simple java REST server and some helper classes to aid in processing requests from a java client.
 
 ##Classes
