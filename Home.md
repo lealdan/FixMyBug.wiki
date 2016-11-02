@@ -2,7 +2,7 @@
 
 A java project which aims to offer bug-fix suggestions for java programs. This is achieved by...
 
-##SETUP NOTES
+##Setup Notes
 
 The database lives in the root directory of the computer (in "/FixMyBugDB"), so everyone should have access to it. Trying to open an sqlite database that doesn't exist will create a new database, so there are a few TEST_DATABASEs running around; they are empty, and if you find one (especially in the git repo), go ahead and delete it.
 
